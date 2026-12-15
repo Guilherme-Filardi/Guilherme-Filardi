@@ -33,8 +33,8 @@ Sou eletricista de formação e acabo escrevendo bastante software. Gosto de pro
 
 | Projeto | O que é | O número |
 |---|---|---|
-| **[Controle de potência para AeroDesign](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign)** | Meu trabalho de graduação. Um ESP32 entre o receptor e o ESC mantém a mesma potência para a mesma posição do manche, mesmo com a bateria descarregando. Controle PID com ação antecipatória, modelo do motor levantado em bancada e placa feita em casa. | Sem controle, a potência caiu de 858 W para 641 W em 78 s. O modelo erra 18,8 W em dados que não entraram no ajuste; o modelo linear usual erra 41,2 W. |
-| **Meu Civic G8** | Datalogger com ESP32 que lê a rede do carro pela porta OBD-II e manda os dados por Bluetooth para um aplicativo Android próprio. | |
+| **[Controle de potência para AeroDesign](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign)** | Meu trabalho de graduação. Um ESP32 entre o receptor e o ESC mantém a mesma potência para a mesma posição do manche, mesmo com a bateria descarregando. Controle PID com ação antecipatória, modelo do motor levantado em bancada e placa feita em casa. | Sem controle, a potência caiu de 869 W para 654 W em 77 s. O modelo erra 18,9 W em dados que não entraram no ajuste; o modelo linear usual erra 41,0 W. |
+| **Meu Golf** *(repositório privado)* | Aplicativo Android que conversa com o meu carro pela porta OBD-II, por Bluetooth: mostradores ao vivo, registro das viagens, leitura de falhas e o caderno de abastecimento e manutenção. Flutter. | 91 sensores e leitura de falhas de 9 centrais, em teste no carro. |
 | **Bancada pino sobre disco** | Instrumentação de baixo custo para ensaio de atrito. | Montada por R$ 600. Artigo aceito na revista RECRIAI em 2026. |
 
 **Software e dados**
@@ -42,6 +42,7 @@ Sou eletricista de formação e acabo escrevendo bastante software. Gosto de pro
 | Projeto | O que é | O número |
 |---|---|---|
 | **PAPEL** | Plataforma web interna de planejamento de projetos industriais na Eldorado Brasil. Python, PostgreSQL, API própria e tela em React. A arquitetura passou por safety assessment para não perder dado nem ficar fora do ar. | Mais de 50 projetos por ano e mais de 2.000 testes automatizados. |
+| **[fuzz player](https://github.com/Guilherme-Filardi/fuzz-player)** | Tocador de música para Windows e Android, sem internet, sem conta e sem anúncio. Toca MP3, FLAC e WAV, edita as etiquetas e as capas, e liga o computador ao celular pela rede de casa. Flutter. | 238 testes automatizados. Pronto para baixar no Windows; no Android, em teste na Google Play. |
 | **[Análise Ethereum](https://github.com/Guilherme-Filardi/analise-ethereum)** | Estudo do ETH com dado público, de 2017 a 2026: risco de compra, gás por hora, previsão diária conferida no dia seguinte e um site para ver tudo. Python, FastAPI e React. | A faixa de 80% acertou 80,3% dos dias. A direção (sobe ou cai) acertou 51,7%, que é cara ou coroa: o tamanho do movimento é previsível, a direção não. |
 | **Extrator de eventos corporativos** *(repositório privado)* | Lê avisos aos acionistas em PDF com o Claude e devolve 23 campos prontos para cadastro. Cada valor vem com o trecho do PDF que o prova, e regras em Python decidem o que vai para revisão humana. | 8 documentos e 184 campos, com gabarito para medir o acerto. 25 testes rodando no GitHub a cada envio. |
 
