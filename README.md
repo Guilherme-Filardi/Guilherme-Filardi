@@ -81,14 +81,6 @@ Sou eletricista de formação e acabo escrevendo bastante software. Gosto de pro
 
 ---
 
-### Tocando agora
-
-<p align="center">
-  <a href="https://open.spotify.com/user/12159242833"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=12159242833&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=true" alt="Tocando agora no Spotify"></a>
-</p>
-
-<br>
-
 > *I am not a good man*  
 > *and maybe i'll never be*  
 >   
