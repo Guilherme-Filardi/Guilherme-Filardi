@@ -1,8 +1,5 @@
-<h1 align="center">Guilherme Filardi</h1>
-
 <p align="center">
-  Engenharia Elétrica · UNESP Ilha Solteira<br>
-  Embarcados · Controle · Confiabilidade · Software e dados
+  <img src="assets/capa.svg" width="100%" alt="Guilherme Filardi, Engenheiro Eletricista e Analista de Projetos I. Ao fundo, uma curva medida em bancada: com o mesmo comando, a potência do motor cai de 869 W para 654 W em 77 segundos.">
 </p>
 
 <p align="center">
@@ -10,43 +7,56 @@
   <a href="mailto:guifilardi@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
+Sou engenheiro eletricista formado pela UNESP e Analista de Projetos I na Engenharia Industrial da **Eldorado Brasil**, no planejamento e controle de projetos de CAPEX. No caminho, acabo escrevendo bastante software. Gosto de problema que dá para medir: o número antes, o número depois e o motivo da diferença.
+
+A curva aí de cima é um deles: a bateria do meu trabalho de graduação descarregando em bancada, com o mesmo comando e cada vez menos potência. [O projeto](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign) é o controle que corrige isso.
+
+## Projetos
+
+### [fuzz player](https://github.com/Guilherme-Filardi/fuzz-player)
+
+Um tocador de música para Windows e Android, para quem ainda tem os próprios arquivos. Sem internet, sem conta e sem anúncio. Disco sem capa ganha um desenho feito pelo próprio som, e o computador e o celular conversam pela rede de casa.
+
 <p align="center">
-  <i>"Regret is proof you've grown. The fact that you wish you had done better<br>
-  means you are already someone who would."</i><br>
-  <sub>Grovyle, em Pokémon Mystery Dungeon: Explorers of Sky</sub>
+  <img src="assets/fuzz-tocando.jpg" width="26%" alt="Tela do fuzz tocando uma música, com a capa desenhada pelo som">
+  <img src="assets/fuzz-discos.jpg" width="26%" alt="Tela do fuzz com a grade de discos, cada um com o seu desenho">
+  <img src="assets/fuzz-onda.jpg" width="26%" alt="Tela do fuzz com a forma de onda da música">
 </p>
 
----
+Flutter, 238 testes automatizados. **[Baixar para Windows](https://github.com/Guilherme-Filardi/fuzz-player/raw/main/download/fuzz-setup.exe)**. No Android, em teste na Google Play.
 
-### Quem sou
+### [Controle de potência para AeroDesign](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign)
 
-Sou eletricista de formação e acabo escrevendo bastante software. Gosto de problema que dá para medir: o número antes, o número depois e o motivo da diferença.
+Meu trabalho de graduação. Um ESP32 entre o receptor e o ESC mantém a mesma potência para a mesma posição do manche, mesmo com a bateria descarregando. PID com ação antecipatória, modelo do motor levantado em bancada e placa feita em casa.
 
-- **Eldorado Brasil**, Engenharia Industrial: planejamento e controle de projetos de CAPEX.
+Na missão simulada, a potência em cada posição do manche variou no máximo **0,2%**. Sem o sistema, a queda é de 16% a 20%. O modelo do motor erra 18,9 W em dados que não entraram no ajuste; o modelo linear usual erra 41,0 W.
+
+### PAPEL
+
+Plataforma web interna de planejamento de projetos industriais na Eldorado Brasil, com mais de 50 projetos por ano e mais de 2.000 testes automatizados. Python, PostgreSQL, API própria e tela em React. A arquitetura passou por safety assessment para não perder dado nem ficar fora do ar.
+
+### E mais
+
+- **[Análise Ethereum](https://github.com/Guilherme-Filardi/analise-ethereum)**: estudo do ETH com dado público, de 2017 a 2026, com previsão diária conferida no dia seguinte. A faixa de 80% acertou 80,3% dos dias; a direção acertou 51,7%, que é cara ou coroa. Python, FastAPI e React.
+- **Meu Golf**: aplicativo Android que conversa com o meu carro pela porta OBD-II, com mostradores ao vivo, leitura de falhas e o caderno de manutenção. São 91 sensores e 9 centrais, em teste no carro. Flutter.
+- **Extrator de eventos corporativos**: lê avisos aos acionistas em PDF com o Claude e devolve 23 campos, cada um com o trecho do PDF que o prova. São 8 documentos e 184 campos, com gabarito para medir o acerto.
+- **Bancada pino sobre disco**: instrumentação de baixo custo para ensaio de atrito, montada por R$ 600. Artigo aceito na revista RECRIAI em 2026.
+
+## De onde eu venho
+
 - **Zebra Aerodesign**, mais de 5 anos: Gerente de Projetos Elétricos e Safety Assessment e, antes, Gerente de Telemetria e Sistemas Embarcados.
-- **UNESP Ilha Solteira**: reconhecimento de mérito como melhor aluno da turma e bolsa de iniciação científica do CNPq, com artigo aceito.
-- **Confiabilidade**: FMEA, FTA, modelagem de ameaças e safety case, usados tanto em avião de competição (SAE ARP4761) quanto em software e dado corporativo.
+- **UNESP Ilha Solteira**: reconhecimento de mérito como melhor aluno da turma e bolsa de iniciação científica do CNPq.
 
-### Projetos
+## O que sei fazer
 
-**Engenharia e embarcados**
+- **Elétrica e eletrônica**: projeto elétrico, eletrônica analógica e digital, processamento de sinais, máquinas e acionamentos.
+- **Controle e embarcados**: PID com ação antecipatória, instrumentação, telemetria e aquisição de dados, protocolos I2C, MQTT, SBUS e S.Port.
+- **Confiabilidade**: safety assessment e safety case, FMEA, FTA, modelagem de ameaças e análise de impacto no negócio (RTO e RPO), tanto em avião de competição (SAE ARP4761) quanto em software e dado corporativo.
+- **Software**: Clean Architecture e DDD, API, testes automatizados, análise de dados e estatística.
+- **Gestão**: projetos de CAPEX, controle físico-financeiro e liderança técnica de equipe.
+- **Inglês fluente.**
 
-| Projeto | O que é | O número |
-|---|---|---|
-| **[Controle de potência para AeroDesign](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign)** | Meu trabalho de graduação. Um ESP32 entre o receptor e o ESC mantém a mesma potência para a mesma posição do manche, mesmo com a bateria descarregando. Controle PID com ação antecipatória, modelo do motor levantado em bancada e placa feita em casa. | Sem controle, a potência caiu de 869 W para 654 W em 77 s. O modelo erra 18,9 W em dados que não entraram no ajuste; o modelo linear usual erra 41,0 W. |
-| **Meu Golf** *(repositório privado)* | Aplicativo Android que conversa com o meu carro pela porta OBD-II, por Bluetooth: mostradores ao vivo, registro das viagens, leitura de falhas e o caderno de abastecimento e manutenção. Flutter. | 91 sensores e leitura de falhas de 9 centrais, em teste no carro. |
-| **Bancada pino sobre disco** | Instrumentação de baixo custo para ensaio de atrito. | Montada por R$ 600. Artigo aceito na revista RECRIAI em 2026. |
-
-**Software e dados**
-
-| Projeto | O que é | O número |
-|---|---|---|
-| **PAPEL** | Plataforma web interna de planejamento de projetos industriais na Eldorado Brasil. Python, PostgreSQL, API própria e tela em React. A arquitetura passou por safety assessment para não perder dado nem ficar fora do ar. | Mais de 50 projetos por ano e mais de 2.000 testes automatizados. |
-| **[fuzz player](https://github.com/Guilherme-Filardi/fuzz-player)** | Tocador de música para Windows e Android, sem internet, sem conta e sem anúncio. Toca MP3, FLAC e WAV, edita as etiquetas e as capas, e liga o computador ao celular pela rede de casa. Flutter. | 238 testes automatizados. Pronto para baixar no Windows; no Android, em teste na Google Play. |
-| **[Análise Ethereum](https://github.com/Guilherme-Filardi/analise-ethereum)** | Estudo do ETH com dado público, de 2017 a 2026: risco de compra, gás por hora, previsão diária conferida no dia seguinte e um site para ver tudo. Python, FastAPI e React. | A faixa de 80% acertou 80,3% dos dias. A direção (sobe ou cai) acertou 51,7%, que é cara ou coroa: o tamanho do movimento é previsível, a direção não. |
-| **Extrator de eventos corporativos** *(repositório privado)* | Lê avisos aos acionistas em PDF com o Claude e devolve 23 campos prontos para cadastro. Cada valor vem com o trecho do PDF que o prova, e regras em Python decidem o que vai para revisão humana. | 8 documentos e 184 campos, com gabarito para medir o acerto. 25 testes rodando no GitHub a cada envio. |
-
-### Ferramentas
+## Ferramentas
 
 **Embarcados e hardware**<br>
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
@@ -71,15 +81,15 @@ Sou eletricista de formação e acabo escrevendo bastante software. Gosto de pro
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Excel VBA](https://img.shields.io/badge/Excel%20VBA-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-**O que sei fazer, em palavras**
-
-- **Elétrica e eletrônica:** projeto elétrico, eletrônica analógica e digital, processamento de sinais, máquinas e acionamentos.
-- **Controle e embarcados:** PID com ação antecipatória, instrumentação, telemetria e aquisição de dados, protocolos I2C, MQTT, SBUS e S.Port.
-- **Confiabilidade:** safety assessment e safety case, FMEA, FTA, modelagem de ameaças, análise de impacto no negócio (RTO e RPO).
-- **Software:** Clean Architecture e DDD, API, testes automatizados, análise de dados e estatística.
-- **Gestão:** projetos de CAPEX, controle físico-financeiro, liderança técnica de equipe. Inglês fluente.
-
 ---
+
+<p align="center">
+  <i>"Regret is proof you've grown. The fact that you wish you had done better<br>
+  means you are already someone who would."</i><br>
+  <sub>Grovyle, em Pokémon Mystery Dungeon: Explorers of Sky</sub>
+</p>
+
+<br>
 
 > *I am not a good man*  
 > *and maybe i'll never be*  
