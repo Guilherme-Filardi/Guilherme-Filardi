@@ -1,5 +1,8 @@
+<h1 align="center">Guilherme Filardi</h1>
+
 <p align="center">
-  <img src="assets/capa.svg" width="100%" alt="Guilherme Filardi, Engenheiro Eletricista e Analista de Projetos I. Ao fundo, uma curva medida em bancada: com o mesmo comando, a potência do motor cai de 869 W para 654 W em 77 segundos.">
+  <b>Engenheiro Eletricista · Analista de Projetos I</b><br>
+  Embarcados · Controle · Confiabilidade · Software e dados
 </p>
 
 <p align="center">
@@ -8,8 +11,6 @@
 </p>
 
 Sou engenheiro eletricista formado pela UNESP e Analista de Projetos I na Engenharia Industrial da **Eldorado Brasil**, no planejamento e controle de projetos de CAPEX. No caminho, acabo escrevendo bastante software. Gosto de problema que dá para medir: o número antes, o número depois e o motivo da diferença.
-
-A curva aí de cima é um deles: a bateria do meu trabalho de graduação descarregando em bancada, com o mesmo comando e cada vez menos potência. [O projeto](https://github.com/Guilherme-Filardi/controle-potencia-aerodesign) é o controle que corrige isso.
 
 ## Projetos
 
@@ -29,7 +30,7 @@ Flutter, 238 testes automatizados. **[Baixar para Windows](https://github.com/Gu
 
 Meu trabalho de graduação. Um ESP32 entre o receptor e o ESC mantém a mesma potência para a mesma posição do manche, mesmo com a bateria descarregando. PID com ação antecipatória, modelo do motor levantado em bancada e placa feita em casa.
 
-Na missão simulada, a potência em cada posição do manche variou no máximo **0,2%**. Sem o sistema, a queda é de 16% a 20%. O modelo do motor erra 18,9 W em dados que não entraram no ajuste; o modelo linear usual erra 41,0 W.
+Em bancada, sem controle, a potência caiu de 869 W para 654 W em 77 s. Na missão simulada, com o controle, a potência em cada posição do manche variou no máximo **0,2%**. Sem o sistema, a queda é de 16% a 20%. O modelo do motor erra 18,9 W em dados que não entraram no ajuste; o modelo linear usual erra 41,0 W.
 
 ### PAPEL
 
