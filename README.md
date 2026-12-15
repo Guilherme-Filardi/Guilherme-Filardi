@@ -60,14 +60,6 @@ Plataforma web interna de planejamento de projetos industriais na Eldorado Brasi
 
 ---
 
-<p align="center">
-  <i>"Regret is proof you've grown. The fact that you wish you had done better<br>
-  means you are already someone who would."</i><br>
-  <sub>Grovyle, em Pokémon Mystery Dungeon: Explorers of Sky</sub>
-</p>
-
-<br>
-
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/poema-celular-escuro.png"><source media="(max-width: 600px)" srcset="assets/poema-celular-claro.png"><source media="(prefers-color-scheme: dark)" srcset="assets/poema-escuro.png"><img src="assets/poema-claro.png" width="100%" alt="Poema: I am not a good man / and maybe i'll never be / but the sky knows / that i try my harder / to be better in every way. / that despite my sins / and my lowest ways / i try to be a better man / than the one i was yesterday."></picture></p>
 
 <p align="center"><code>@}-,-'--</code></p>
