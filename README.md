@@ -40,7 +40,6 @@ Plataforma web interna de planejamento de projetos industriais na Eldorado Brasi
 
 - **[Análise Ethereum](https://github.com/Guilherme-Filardi/analise-ethereum)**: estudo do ETH com dado público, de 2017 a 2026, com previsão diária conferida no dia seguinte. A faixa de 80% acertou 80,3% dos dias; a direção acertou 51,7%, que é cara ou coroa. Python, FastAPI e React.
 - **Meu Golf**: aplicativo Android que conversa com o meu carro pela porta OBD-II, com mostradores ao vivo, leitura de falhas e o caderno de manutenção. São 91 sensores e 9 centrais, em teste no carro. Flutter.
-- **Extrator de eventos corporativos**: lê avisos aos acionistas em PDF com o Claude e devolve 23 campos, cada um com o trecho do PDF que o prova. São 8 documentos e 184 campos, com gabarito para medir o acerto.
 - **Bancada pino sobre disco**: instrumentação de baixo custo para ensaio de atrito, montada por R$ 600. Artigo aceito na revista RECRIAI em 2026.
 
 ## De onde eu venho
