@@ -19,7 +19,7 @@ Sou engenheiro eletricista formado pela UNESP e Analista de Projetos I na Engenh
 
 Um tocador de música para Windows e Android, para quem ainda tem os próprios arquivos. Sem internet, sem conta e sem anúncio. Disco sem capa ganha um desenho feito pelo próprio som, e o computador e o celular conversam pela rede de casa.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fuzz-escuro.webp"><img src="assets/fuzz-claro.webp" width="100%" alt="Três telas do fuzz, com flores ao fundo: a música tocando, a grade de discos e a forma de onda"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fuzz-escuro.webp"><img src="assets/fuzz-claro.webp" width="100%" alt="Três telas do fuzz, com galhos, flores e uma espada ao fundo: a música tocando, a grade de discos e a forma de onda"></picture></p>
 
 Flutter, 238 testes automatizados. **[Baixar para Windows](https://github.com/Guilherme-Filardi/fuzz-player/raw/main/download/fuzz-setup.exe)**. No Android, em teste na Google Play.
 
@@ -68,19 +68,8 @@ Plataforma web interna de planejamento de projetos industriais na Eldorado Brasi
 
 <br>
 
-> *I am not a good man*  
-> *and maybe i'll never be*  
->   
-> *but the sky knows*  
-> *that i try my harder*  
-> *to be better in every way.*  
->   
-> *that despite my sins*  
-> *and my lowest ways*  
->   
-> *i try to be a better man*  
-> *than the one i was yesterday.*  
->  
-> `@}-,-'--`
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/poema-celular-escuro.png"><source media="(max-width: 600px)" srcset="assets/poema-celular-claro.png"><source media="(prefers-color-scheme: dark)" srcset="assets/poema-escuro.png"><img src="assets/poema-claro.png" width="100%" alt="Poema: I am not a good man / and maybe i'll never be / but the sky knows / that i try my harder / to be better in every way. / that despite my sins / and my lowest ways / i try to be a better man / than the one i was yesterday."></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jardim-escuro.png"><img src="assets/jardim-claro.png" width="100%" alt="Um jardim de lírios-aranha, rosas e uma dália, em pontilhado"></picture></p>
+<p align="center"><code>@}-,-'--</code></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/jardim-escuro.png"><img src="assets/jardim-claro.png" width="100%" alt="Um jardim de lírios e cerejeiras em pontilhado, com estrelas, uma lua e uma aranha"></picture></p>
