@@ -1,4 +1,4 @@
-<h1 align="center">Guilherme Filardi</h1>
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/capa-celular-escuro.png"><source media="(max-width: 600px)" srcset="assets/capa-celular-claro.png"><source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.png"><img src="assets/capa-claro.png" width="100%" alt="Guilherme Filardi"></picture></p>
 
 <p align="center">
   <b>Engenheiro Eletricista · Analista de Projetos I</b><br>
@@ -6,22 +6,21 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/guilhermefilardifeis"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:guifilardi@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/guilhermefilardifeis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/b-linkedin-escuro.png"><img src="assets/b-linkedin-claro.png" width="140" alt="LinkedIn"></picture></a>
+  &nbsp;
+  <a href="mailto:guifilardi@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/b-email-escuro.png"><img src="assets/b-email-claro.png" width="140" alt="E-mail"></picture></a>
 </p>
 
 Sou engenheiro eletricista formado pela UNESP e Analista de Projetos I na Engenharia Industrial da **Eldorado Brasil**, no planejamento e controle de projetos de CAPEX. No caminho, acabo escrevendo bastante software. Gosto de problema que dá para medir: o número antes, o número depois e o motivo da diferença.
 
-## Projetos
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-projetos-escuro.png"><img src="assets/t-projetos-claro.png" width="100%" alt="Projetos"></picture></h3>
 
 ### [fuzz player](https://github.com/Guilherme-Filardi/fuzz-player)
 
 Um tocador de música para Windows e Android, para quem ainda tem os próprios arquivos. Sem internet, sem conta e sem anúncio. Disco sem capa ganha um desenho feito pelo próprio som, e o computador e o celular conversam pela rede de casa.
 
 <p align="center">
-  <img src="assets/fuzz-tocando.jpg" width="26%" alt="Tela do fuzz tocando uma música, com a capa desenhada pelo som">
-  <img src="assets/fuzz-discos.jpg" width="26%" alt="Tela do fuzz com a grade de discos, cada um com o seu desenho">
-  <img src="assets/fuzz-onda.jpg" width="26%" alt="Tela do fuzz com a forma de onda da música">
+  <img src="assets/fuzz-telas.png" width="678" alt="Três telas do fuzz em pontilhado: a música tocando, a grade de discos e a forma de onda">
 </p>
 
 Flutter, 238 testes automatizados. **[Baixar para Windows](https://github.com/Guilherme-Filardi/fuzz-player/raw/main/download/fuzz-setup.exe)**. No Android, em teste na Google Play.
@@ -42,12 +41,12 @@ Plataforma web interna de planejamento de projetos industriais na Eldorado Brasi
 - **Meu Golf**: aplicativo Android que conversa com o meu carro pela porta OBD-II, com mostradores ao vivo, leitura de falhas e o caderno de manutenção. São 91 sensores e 9 centrais, em teste no carro. Flutter.
 - **Bancada pino sobre disco**: instrumentação de baixo custo para ensaio de atrito, montada por R$ 600. Artigo aceito na revista RECRIAI em 2026.
 
-## De onde eu venho
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-origem-escuro.png"><img src="assets/t-origem-claro.png" width="100%" alt="De onde eu venho"></picture></h3>
 
 - **Zebra Aerodesign**, mais de 5 anos: Gerente de Projetos Elétricos e Safety Assessment e, antes, Gerente de Telemetria e Sistemas Embarcados.
 - **UNESP Ilha Solteira**: reconhecimento de mérito como melhor aluno da turma e bolsa de iniciação científica do CNPq.
 
-## O que sei fazer
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-sei-fazer-escuro.png"><img src="assets/t-sei-fazer-claro.png" width="100%" alt="O que sei fazer"></picture></h3>
 
 - **Elétrica e eletrônica**: projeto elétrico, eletrônica analógica e digital, processamento de sinais, máquinas e acionamentos.
 - **Controle e embarcados**: PID com ação antecipatória, instrumentação, telemetria e aquisição de dados, protocolos I2C, MQTT, SBUS e S.Port.
@@ -56,12 +55,12 @@ Plataforma web interna de planejamento de projetos industriais na Eldorado Brasi
 - **Gestão**: projetos de CAPEX, controle físico-financeiro e liderança técnica de equipe.
 - **Inglês fluente.**
 
-## Ferramentas
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/t-ferramentas-escuro.png"><img src="assets/t-ferramentas-claro.png" width="100%" alt="Ferramentas"></picture></h3>
 
 - **Embarcados e hardware**: C++, ESP32, Arduino, KiCad, MATLAB e Simulink.
 - **Software e dados**: Python, pandas, FastAPI, PostgreSQL, TypeScript, React, JavaScript, HTML, CSS, Swift, Flutter e Excel VBA.
 
----
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/fim-escuro.png"><img src="assets/fim-claro.png" width="100%" alt=""></picture></p>
 
 <p align="center">
   <i>"Regret is proof you've grown. The fact that you wish you had done better<br>
